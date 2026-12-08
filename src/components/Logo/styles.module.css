@@ -5,7 +5,6 @@
   gap: 2.4rem;
   padding-top: 3.2rem;
 }
-
 .logoLink {
   display: flex;
   flex-direction: column;
@@ -18,11 +17,9 @@
   color: var(--primary);
   transition: all 0.1s ease-in-out;
 }
-
 .logoLink:hover {
-  filter: brightness(50%);
+  filter: brightness(80%);
 }
-
 .logoLink svg {
   width: 6.4rem;
   height: 6.4rem;
