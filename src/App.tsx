@@ -1,21 +1,19 @@
+import { Heading } from './components/Heading';
+import { Container } from './components/Container';
+import { Logo } from './components/Logo';
+
 import './styles/theme.css';
 import './styles/global.css';
-import { Container } from './components/Container';
 
 export function App() {
   return (
     <>
       <Container>
-        <section>LOGO</section>
+        <Logo />
       </Container>
+
       <Container>
-        <section>MENU</section>
-      </Container>
-      <Container>
-        <section>FORMS</section>
-      </Container>
-      <Container>
-        <section>FOOTER</section>
+        <Heading>MENU</Heading>
       </Container>
     </>
   );
