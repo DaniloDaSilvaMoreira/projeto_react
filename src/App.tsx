@@ -7,7 +7,7 @@ export function App() {
 
   return (
     <>
-    <Heading />
+    <Heading attr={123} attr2='String'>Olá mundo!</Heading>
       <p>
         Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod
         tempor incididunt ut labore et dolore magna aliqua.
