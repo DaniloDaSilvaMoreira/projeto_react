@@ -3,8 +3,6 @@ import './styles/global.css';
 import {Heading} from './components/Heading';
 
 export function App() {
-  console.log('0i');
-
   return (
     <>
     <Heading attr={123} attr2='String'>Olá mundo!</Heading>
