@@ -1,11 +1,18 @@
 import './styles/theme.css';
 import './styles/global.css';
 import {Heading} from './components/Heading';
+import { TimerIcon } from 'lucide-react';
 
 export function App() {
   return (
     <>
-    <Heading attr={123} attr2='String'>Olá mundo!</Heading>
+    <Heading>
+      Olá mundo! 
+      <button>
+       <TimerIcon />
+        Click me
+      </button>
+    </Heading>
       <p>
         Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod
         tempor incididunt ut labore et dolore magna aliqua.
