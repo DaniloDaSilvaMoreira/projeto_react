@@ -1,7 +1,15 @@
 import { Home } from './pages/home';
+import { TaskContextProvider } from './contexts/TaskContext';
+
 import './styles/theme.css';
 import './styles/global.css';
 
+
+
 export function App() {
-  return <Home />;
+  return (
+    <TaskContextProvider>
+      <Home />
+    </TaskContextProvider>
+  );
 }
